@@ -327,7 +327,7 @@ footer .sp{margin-left:auto}
     {when:'Apr 2025 – present',title:'DevOps Engineer',org:'Xammer Technologies · Noida',stack:['aws','azure','gcp','k8s','helm','tf','gha','jenkins','grafana','otel'],items:[
       'Lead the technology function at an early-stage cloud managed services company: cloud architecture, DevOps, security and product engineering for the XamOps platform and for enterprise customer environments.',
       'Run production workloads on Amazon EKS and ECS with Helm (cluster operations, RBAC, IAM, monitoring), and added safety checks to automated cluster remediation before any change reaches a live cluster.',
-      'Moved the full XamOps stack from AWS Hyderabad to Mumbai with zero downtime.',
+      'Run the XamOps production stack on AWS: VPC, ALB, Auto Scaling groups from golden AMIs, PostgreSQL, Redis and nginx.',
       'Built AutoSpotting and the XamOps cost features: rightsizing, Spot and reservation coverage, EBS cleanup, and AWS billing reconciled with CUR 2.0.',
       'Manage infrastructure as code with Terraform and CloudFormation, including a generator that turns architecture diagrams into Terraform.',
       'Fixed a failing UAT pipeline and added CI/CD failure analysis that parses build logs, classifies the failure and alerts on Slack and email.',
@@ -346,7 +346,6 @@ footer .sp{margin-left:auto}
     {k:'AIOps',t:'AI SRE agent',d:'An LLM-based SRE agent on AWS Bedrock AgentCore that investigates incidents with live AWS data and runbooks in a Bedrock Knowledge Base. Read-only except one tag-scoped remediation. Kytte, a self-hosted platform on ECS, tracks its errors, latency and cost.',s:['aws','pg','redis']},
     {k:'GPU infrastructure',t:'LLM inference on Yotta Cloud',d:'Provisioned two VMs with 4x H100 SXM each on Yotta Shakti Cloud for multi-tenant inference with vLLM, evaluated Mistral 7B, DeepSeek and GLM-4, and wrote the hardware sizing document.',s:['NVIDIA H100','vLLM']},
     {k:'Storage',t:'Self-hosted S3-compatible storage',d:'JBOD disks, XFS, erasure coding, per-tenant IAM and usage metering, plus the rate card. Chose SeaweedFS for the next phase after MinIO moved to maintenance mode.',s:['MinIO','SeaweedFS']},
-    {k:'Migration',t:'Zero-downtime region move',d:'Moved the XamOps stack from ap-south-2 to ap-south-1, rebuilding the VPC, ALB, Auto Scaling groups, golden AMIs, PostgreSQL, Redis and nginx layers.',s:['aws','pg','redis','nginx']},
     {k:'Infrastructure as code',t:'Terraform from diagrams',d:'A generator that turns architecture diagrams into deployable Terraform, so the design and the running infrastructure stay in sync.',s:['tf']}
   ];
   const sk=[
@@ -376,7 +375,6 @@ footer .sp{margin-left:auto}
     tag:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2.5 2.5h5l6 6-5 5-6-6z"/><circle cx="5.5" cy="5.5" r="1"/></svg>'
   };
   const ev=[
-    ['merge','','merged','Zero-downtime region move','ap-south-2 to ap-south-1'],
     ['push','','shipped','AutoSpotting','ASG, MIG and VMSS on Spot'],
     ['#','100+','customers on XamOps'],
     ['pr','p','opened','Least-privilege IAM analyzer','cross-account audit'],
